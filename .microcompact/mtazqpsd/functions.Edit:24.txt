@@ -1,0 +1,82 @@
+The file /home/project/src/components/ProjectsSection.tsx has been updated. Made 1 replacement.
+
+Here's the result of running `cat -n` on a snippet of the edited file:
+  45→        <h2 className="text-2xl font-bold gradient-text">科研项目 &amp; 作品集</h2>
+  46→        <div className="flex-1 h-px bg-border" />
+  47→      </div>
+  48→
+  49→      {/* 科研项目 */}
+  50→      <div id="research" className="reveal mb-12 scroll-mt-24">
+  51→        <div className="flex items-center gap-2 mb-4">
+  52→          <FlaskConical className="text-neon" size={18} />
+  53→          <h3 className="text-lg font-semibold">科研项目</h3>
+  54→          {isEditing && (
+  55→            <button onClick={addResearch} className="ml-auto text-xs text-neon hover:underline flex items-center gap-1">
+  56→              <Plus size={14} /> 添加
+  57→            </button>
+  58→          )}
+  59→        </div>
+  60→        <div className="space-y-3">
+  61→          {resList.map((r, idx) => (
+  62→            <div key={idx} className="card-hover rounded-lg border border-border bg-card p-5">
+  63→              {isEditing ? (
+  64→                <div className="space-y-2">
+  65→                  <input value={r.title} onChange={(e) => updateResearch(idx, "title", e.target.value)} className="w-full bg-input rounded px-2 py-1 text-sm" />
+  66→                  <div className="flex gap-2">
+  67→                    <input value={r.period} onChange={(e) => updateResearch(idx, "period", e.target.value)} className="bg-input rounded px-2 py-1 text-xs" />
+  68→                    <input value={r.role} onChange={(e) => updateResearch(idx, "role", e.target.value)} className="bg-input rounded px-2 py-1 text-xs" />
+  69→                  </div>
+  70→                  {r.details.map((d, di) => (
+  71→                    <input key={di} value={d} onChange={(e) => updateResearchDetail(idx, di, e.target.value)} className="w-full bg-input rounded px-2 py-1 text-xs" />
+  72→                  ))}
+  73→                  <button onClick={() => removeResearch(idx)} className="text-destructive text-xs flex items-center gap-1">
+  74→                    <Trash2 size={12} /> 删除
+  75→                  </button>
+  76→                </div>
+  77→              ) : (
+  78→                <>
+  79→                  <div className="flex items-center justify-between mb-2">
+  80→                    <h4 className="font-semibold text-sm">{r.title}</h4>
+  81→                    <span className="text-xs text-neon font-mono">{r.role}</span>
+  82→                  </div>
+  83→                  <p className="text-xs text-muted-foreground mb-3">{r.period}</p>
+  84→                  <ul className="space-y-1">
+  85→                    {r.details.map((d, di) => (
+  86→                      <li key={di} className="text-xs text-muted-foreground flex gap-2">
+  87→                        <span className="text-neon shrink-0">▸</span>
+  88→                        {d}
+  89→                      </li>
+  90→                    ))}
+  91→                  </ul>
+  92→                </>
+  93→              )}
+  94→            </div>
+  95→          ))}
+  96→        </div>
+  97→      </div>
+  98→
+  99→      {/* 作品集 */}
+ 100→      <div id="projects" className="reveal scroll-mt-24">
+ 101→        <div className="flex items-center gap-2 mb-4">
+ 102→          <FolderGit2 className="text-neon" size={18} />
+ 103→          <h3 className="text-lg font-semibold">作品集</h3>
+ 104→          {isEditing && (
+ 105→            <button onClick={addProject} className="ml-auto text-xs text-neon hover:underline flex items-center gap-1">
+ 106→              <Plus size={14} /> 添加
+ 107→            </button>
+ 108→          )}
+ 109→        </div>
+ 110→        <div className="grid md:grid-cols-2 gap-4">
+ 111→          {projList.map((p, idx) => (
+ 112→            <div key={idx} className="card-hover rounded-lg border border-border bg-card p-5">
+ 113→              {isEditing ? (
+ 114→                <div className="space-y-2">
+ 115→                  <input value={r.title} onChange={(e) => updateResearch(idx, "title", e.target.value)} className="w-full bg-input rounded px-2 py-1 text-sm" />
+ 116→                  <div className="flex gap-2">
+
+<system-reminder>
+❗你上一轮只调用了一个工具改了一个文件，低效且啰嗦。
+• 多个文件的修改：必须在【同一条 tool_calls】里一次性批量调用多个 Edit，不要一轮只改一个文件。
+• 同一文件的多处修改：必须在【同一条 tool_calls】里一次性改完（同批多个 Edit），严禁一轮只改一行、反复来回编辑。
+• 🔴 严禁改用 Write 整文件重写来「换个思路」：同一文件被整体重写会被判定为更强的死循环信号并直接拦截，正确做法是把剩余修改合并成一批 Edit 提交。
+</system-reminder>

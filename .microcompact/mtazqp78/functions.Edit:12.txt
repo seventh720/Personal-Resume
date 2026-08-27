@@ -1,0 +1,14 @@
+The file /home/project/src/components/ProjectsSection.tsx has been updated. Made 1 replacement.
+
+Here's the result of running `cat -n` on a snippet of the edited file:
+  97→          ))}
+  98→        </div>
+  99→      </div>
+ 100→
+ 101→      {/* 科研项目 */}
+ 102→      <div id="research" className="reveal scroll-mt-24">
+ 103→        <div className="flex items-center gap-2 mb-4">
+ 104→          <FlaskConical className="text-neon" size={18} />
+ 105→          <h3 className="text-lg font-semibold">科研项目</h3>
+ 106→          {isEditing && (
+ 107→            <button onClick={addResearch} className="ml-auto text-xs text-neon hover:underline flex items-center gap-1">

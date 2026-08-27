@@ -1,0 +1,14 @@
+The file /home/project/src/components/AwardsSection.tsx has been updated. Made 1 replacement.
+
+Here's the result of running `cat -n` on a snippet of the edited file:
+ 152→          ))}
+ 153→        </div>
+ 154→      </section>
+ 155→
+ 156→      {/* 专业技能 */}
+ 157→      <section id="skills" className="reveal scroll-mt-24">
+ 158→        <div className="flex items-center gap-2 mb-6">
+ 159→          <Code2 className="text-neon" size={20} />
+ 160→          <h3 className="text-lg font-semibold text-neon font-mono">06 / 专业技能</h3>
+ 161→        </div>
+ 162→        <div className="grid gap-6 md:grid-cols-3">

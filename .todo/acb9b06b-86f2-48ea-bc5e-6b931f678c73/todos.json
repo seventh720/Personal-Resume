@@ -1,0 +1,44 @@
+[
+  {
+    "content": "读取 meoo-cloud 必读文档（database/auth/edge-functions）",
+    "id": "1",
+    "priority": "high",
+    "status": "completed"
+  },
+  {
+    "content": "初始化云服务 + 建表（简历数据/访客统计/用户）",
+    "id": "2",
+    "priority": "high",
+    "status": "completed"
+  },
+  {
+    "content": "搭建设计系统（styles.css 科技极简 tokens）+ types 契约 + hooks",
+    "id": "3",
+    "priority": "high",
+    "status": "completed"
+  },
+  {
+    "content": "Swarms 并行生成简历展示组件",
+    "id": "4",
+    "priority": "high",
+    "status": "completed"
+  },
+  {
+    "content": "实现登录页 + 管理面板（/admin 统计看板 + 编辑模式）+ 首页编排",
+    "id": "5",
+    "priority": "high",
+    "status": "completed"
+  },
+  {
+    "content": "pnpm build + dev 验证 + 截图验收（白屏已修复）",
+    "id": "6",
+    "priority": "high",
+    "status": "completed"
+  },
+  {
+    "content": "启用注册登录服务 + 创建 AGENTS.md",
+    "id": "7",
+    "priority": "high",
+    "status": "completed"
+  }
+]

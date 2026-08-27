@@ -1,0 +1,14 @@
+The file /home/project/src/components/ProjectsSection.tsx has been updated. Made 1 replacement.
+
+Here's the result of running `cat -n` on a snippet of the edited file:
+  45→        <h2 className="text-2xl font-bold gradient-text">作品集 &amp; 科研</h2>
+  46→        <div className="flex-1 h-px bg-border" />
+  47→      </div>
+  48→
+  49→      {/* 作品集 */}
+  50→      <div id="projects" className="reveal mb-12 scroll-mt-24">
+  51→        <div className="flex items-center gap-2 mb-4">
+  52→          <FolderGit2 className="text-neon" size={18} />
+  53→          <h3 className="text-lg font-semibold">作品集</h3>
+  54→          {isEditing && (
+  55→            <button onClick={addProject} className="ml-auto text-xs text-neon hover:underline flex items-center gap-1">

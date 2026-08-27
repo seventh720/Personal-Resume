@@ -1,0 +1,51 @@
+The file /home/project/src/components/AwardsSection.tsx has been updated. Made 1 replacement.
+
+Here's the result of running `cat -n` on a snippet of the edited file:
+ 105→  }
+ 106→
+ 107→  return (
+ 108→    <div id="awards" className="space-y-12 scroll-mt-20 py-12">
+ 109→      {/* 荣誉奖项 */}
+ 110→      <section id="awards" className="reveal scroll-mt-24">
+ 111→        <div className="flex items-center gap-2 mb-6">
+ 112→          <Award className="text-neon" size={20} />
+ 113→          <h3 className="text-lg font-semibold text-neon font-mono">04 / 荣誉奖项</h3>
+ 114→        </div>
+ 115→        <div className="relative pl-6 border-l border-border space-y-4">
+
+<system-reminder>
+❗你上一轮只调用了一个工具改了一个文件，低效且啰嗦。
+• 多个文件的修改：必须在【同一条 tool_calls】里一次性批量调用多个 Edit，不要一轮只改一个文件。
+• 同一文件的多处修改：必须在【同一条 tool_calls】里一次性改完（同批多个 Edit），严禁一轮只改一行、反复来回编辑。
+• 🔴 严禁改用 Write 整文件重写来「换个思路」：同一文件被整体重写会被判定为更强的死循环信号并直接拦截，正确做法是把剩余修改合并成一批 Edit 提交。
+</system-reminder>
+
+<system-reminder>
+🦭 Agent 模式。动手前先判断任务类型：
+• 简单开放 → 极简需求（如写个helloworld），直接执行
+• 简单明确 → 无需 TODO，直接干；🔴 2+ 个独立文件在同一条 tool_calls 里一次性批量调用多个 Write/Edit，别一轮只写一个
+• 复杂明确 → 先用 TodoWrite 拆解跟踪，多文件阶段同一条 tool_calls 批量提交
+• 复杂模糊 → 先判断是否存在高影响澄清；必要时通过 AskUserQuestion 一次性问清，否则基于合理默认开工
+• 交付类型判断 → PPT/数据分析按网页应用交付，构建页面呈现；文档处理/图片生成才是在 /home/project/tmp/ 处理，成品交付到 /home/user-files/outputs/，不新建应用页面
+• 已缓存文件不要重复 Read；子组件全部写完后再写首页整合（首页此前不应存在，提前写只能猜 API）
+• ⚠️ HMR 默认关闭：任何代码变动后代码都不会自动生效，预览跑的仍是旧版本，必须先跑 `pnpm run dev` 让最新代码编译生效，再做任何验证或截图操作
+• 收尾必须先跑 `pnpm run build`，再跑 `pnpm run dev`；仅在【0→1 首次交付 / 大改动 / 用户报白屏·异常·样式问题等需视觉判断】时才运行 `meoo-cli read-browser-screenshot --context "本次交付内容"` 验收首屏，日常小改动无需截图；发现白屏/错误页/空白/加载中必须先修复；最终消息必须先在 assistant 正文写完整交付总结，再同一条消息调用 CompleteTask
+• 🚨 所有工具调用必须通过系统原生 FunctionCall（tool_calls）接口发起，严禁在回复正文中以文本/JSX/XML 标签形式书写工具调用，那不会被执行，用户只会看到一堆原始标签文本
+• 严禁只发 CompleteTask tool_calls 而正文为空
+</system-reminder>
+
+<system-reminder>
+设计规范生效中。
+• 样式写法见 react-design skill：token 进 `src/styles.css`（`@theme inline`），组件用 theme utility
+• 页面与组件必须适配 PC 与 H5；色值：纯深色只写 `:root`，非纯深色默认 `:root` + `.dark`
+• 间距、字号、圆角等走 design token
+• 图片生成需与项目视觉风格一致
+</system-reminder>
+
+<system-reminder>
+• 必须使用中文回答，合理批量调用工具
+• 严禁输出空内容(no content)
+• 遵守 CompleteTask 交付规则：正文交付总结与 CompleteTask 调用同批发出
+• 严禁向用户提及"死循环""循环""被阻止""系统检测"等内部概念；需要换方案时只说"让我换个思路"或"让我好好想想"
+• 验证双门禁：`pnpm run build` 全量编译检查 + `pnpm run dev` 启动预览，二者缺一不可
+</system-reminder>

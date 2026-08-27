@@ -1,0 +1,21 @@
+The file /home/project/src/components/ProjectsSection.tsx has been updated. Made 1 replacement.
+
+Here's the result of running `cat -n` on a snippet of the edited file:
+  38→  const addResearch = () => setEditResearch((prev) => [...prev, { title: "新科研", period: "", role: "", details: [""] }]);
+  39→  const removeResearch = (idx: number) => setEditResearch((prev) => prev.filter((_, i) => i !== idx));
+  40→
+  41→  return (
+  42→    <section className="scroll-mt-20 py-16 px-4 md:px-8 max-w-5xl mx-auto">
+  43→      <div className="reveal flex items-center gap-3 mb-8">
+  44→        <span className="font-mono text-sm text-neon">03</span>
+  45→        <h2 className="text-2xl font-bold gradient-text">科研项目 &amp; 作品集</h2>
+  46→        <div className="flex-1 h-px bg-border" />
+  47→      </div>
+  48→
+  49→      {/* 科研项目 */}
+  50→      <div id="research" className="reveal mb-12 scroll-mt-24">
+  51→        <div className="flex items-center gap-2 mb-4">
+  52→          <FolderGit2 className="text-neon" size={18} />
+  53→          <h3 className="text-lg font-semibold">作品集</h3>
+  54→          {isEditing && (
+  55→            <button onClick={addProject} className="ml-auto text-xs text-neon hover:underline flex items-center gap-1">
